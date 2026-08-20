@@ -1,24 +1,24 @@
-# Oi, eu sou a Hillary 🖖
+# Hi, I'm Hillary 🖖
 
-Sou estudante de Engenharia de Software com foco em DBA.
+I am a Software Engineering student specialising in DBA.
 
-Buscando desenvolver prática em backend, com interesse especial na parte de organização e bancos de dados.
+I am looking to gain practical experience in backend development, with a particular interest in organisation and databases.
 
 ---
  
-### 🔧 Tecnologias
+### 🖱 Technologies
  
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
  
-### 🌱 Estudando atualmente
+### ☕ Currently studying
  
-- Fundamentos de Engenharia de Software (requisitos, modelagem de sistemas, orientação a objetos) na faculdade;
-- Java e Python;
-- Inglês técnico, para acompanhar documentações e conteúdos da área;
+- Fundamentals of Software Engineering (requirements, systems modelling, object-oriented programming) at university;
+- Java and Python;
+- Technical English, to understand documentation and content in this field;
 
-### 📫 Contato
+### 💬 Contact
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hillarysenadev)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hillarysenabas@gmail.com)
