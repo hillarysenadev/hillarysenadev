@@ -25,9 +25,7 @@ I am looking to gain practical experience in backend development, with a particu
  
 ---
  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hillarysenadev&show_icons=true&theme=dark" alt="stats" />
-</p>
+
  
 
 
